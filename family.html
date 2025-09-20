@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavorya - Family Dine-in</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Titan+One&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cinzel', serif;
+        }
+
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-greatvibes {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .review-text {
+            font-family: sans-serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1564758866811-4780aa0a1f49?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            transition: all 0.3s ease;
+        }
+
+        .offer-card {
+            background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 100%);
+        }
+
+        .offer-toggle:checked+.offer-content {
+            display: block;
+        }
+
+        .offer-content {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="bg-orange-50">
+    <!-- Navbar -->
+    <nav class="bg-orange-200 shadow-md py-4 px-6 flex justify-between items-center sticky top-0 z-50">
+        <a href="flavorya.html" class="text-3xl font-greatvibes text-orange-500">Flavorya</a>
+        <ul class="flex space-x-6 text-lg">
+            <li><a href="#" class="hover:text-orange-400">Home</a></li>
+            <li><a href="#menu" class="hover:text-orange-400">Menu</a></li>
+            <li><a href="#about" class="hover:text-orange-400">About</a></li>
+            <li><a href="#reviews" class="hover:text-orange-400">Reviews</a></li>
+            <li><a href="#contact" class="hover:text-orange-400">Contact Us</a></li>
+        </ul>
+    </nav>
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col items-center justify-center px-6 py-20 bg-orange-50 text-center">
+        <h1 class="font-greatvibes text-orange-600 text-6xl md:text-7xl font-bold mb-6">
+            Flavorya — Family Dine ‒ in
+        </h1>
+        <p class="text-lg md:text-xl text-orange-900 font-light max-w-2xl mb-6 leading-relaxed whitespace-nowrap text-center">
+            Celebrating family bonds with flavors that feel like home ❤️👨‍👩‍👧‍👦🍽️
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mt-4">
+            <a href="#menu"
+                class="bg-orange-500 hover:bg-orange-700 text-white font-medium py-3 px-6 rounded-lg shadow-md transition duration-300">
+                Explore Menu
+            </a>
+            <a href="#reserve"
+                class="border-2 border-orange-500 text-orange-500 hover:bg-orange-500 hover:text-white font-medium py-3 px-6 rounded-lg shadow-md transition duration-300">
+                Reserve Table
+            </a>
+        </div>
+        <img src="images/family.png" alt="Family Dining"
+            class="w-full max-w-3xl mx-auto rounded-3xl shadow-lg mt-10" />
+    </section>
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
+        <div class="container mx-auto px-4">
+            <h2 class="font-playfair text-4xl font-bold text-center text-orange-800 mb-12">
+                Our Family Favorites
+                <div class="w-20 h-1 bg-orange-400 mx-auto mt-4 rounded"></div>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-5 gap-8">
+                <!-- Garlic Butter Mushroom -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-200 to-amber-200 flex items-center justify-center">
+                        <div class="h-48 w-full overflow-hidden"><img src="images/mushroom.jpg"
+                                alt="Garlic Butter Mushroom" class="h-full w-full object-cover"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800 mb-2">Garlic Butter Mushroom</h3>
+                        <p class="text-gray-600 text-sm mb-4">Juicy mushrooms sautéed in garlic butter and herbs on a
+                            crispy flatbread.</p>
+
+                    </div>
+                </div>
+                <!-- Malai Kofta -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-200 to-amber-200 flex items-center justify-center">
+                        <div class="h-48 w-full overflow-hidden"><img src="images/malai-kofta.avif" alt="Malai Kofta"
+                                class="h-full w-full object-cover"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800 mb-2">Malai Kofta</h3>
+                        <p class="text-gray-600 text-sm mb-4">Rich and creamy kofta curry made with soft paneer
+                            dumplings and aromatic spices.</p>
+
+                    </div>
+                </div>
+                <!-- Dal Makhani -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-200 to-amber-200 flex items-center justify-center">
+                        <div class="h-48 w-full overflow-hidden"><img src="images/dal-makhani.jpg" alt="Dal Makhani"
+                                class="h-full w-full object-cover"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800 mb-2">Dal Makhani</h3>
+                        <p class="text-gray-600 text-sm mb-4">Slow-cooked black lentils in buttery tomato gravy with
+                            cream, a North Indian favorite.</p>
+
+                    </div>
+                </div>
+                <!-- Kadhai Paneer -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-200 to-amber-200 flex items-center justify-center">
+                        <div class="h-48 w-full overflow-hidden"><img src="images/kadhai-paneer.webp"
+                                alt="Kadhai Paneer" class="h-full w-full object-cover"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800 mb-2">Kadhai Paneer</h3>
+                        <p class="text-gray-600 text-sm mb-4">Spicy paneer curry tossed with capsicum, onions, and
+                            Indian spices.</p>
+
+                    </div>
+                </div>
+                <!-- Rasmali -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-200 to-amber-200 flex items-center justify-center">
+                        <div class="h-48 w-full overflow-hidden"><img src="images/rasmalai.avif" alt="Rasmalai"
+                                class="h-full w-full object-cover"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800 mb-2">Rasmalai</h3>
+                        <p class="text-gray-600 text-sm mb-4">Soft rasgullas soaked in cardamom milk and saffron cream.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mt-6">
+                <a href="#fullmenu"
+                    class="inline-block bg-orange-400 hover:bg-orange-600 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transform hover:scale-105">
+                    Explore Full Menu
+                </a>
+            </div>
+        </div>
+
+    </section>
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
+
+
+        <div class="container mx-auto px-4">
+            <h2 class="font-playfair text-4xl font-bold text-center text-orange-800 mb-12">
+                What Families Say
+                <div class="w-20 h-1 bg-orange-400 mx-auto mt-4 rounded"></div>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-200 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-orange-800 font-bold">SH</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Awasthi Family</h4>
+                            <div class="text-yellow-400">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic review-text">
+                        "The rasmalai was divine! Kids loved the pizza and pasta. Will come back again."
+                    </p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-200 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-orange-800 font-bold">VP</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Panday Parivaar</h4>
+                            <div class="text-yellow-400">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic review-text">
+                        "Perfect for our anniversary celebration with the kids. Loved the ambiance and Indian touch."
+                    </p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-200 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-orange-800 font-bold">MG</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Tiwari Family</h4>
+                            <div class="text-yellow-400">★★★★☆</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic review-text">
+                        "Delicious food with great vegetarian options. Kadhai paneer is a must-try!"
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Footer -->
+    <footer class="bg-orange-200 text-orange-900 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="font-playfair text-2xl font-bold mb-4 text-orange-700">Contact Us</h5>
+                    <p class="mb-2 text-lg">📞 +91 8934852273</p>
+                    <p class="mb-2 text-lg">📧 families@flavorya.com</p>
+                    <p class="text-lg">702 Flavorya Avenue, Mall Road, Kanpur</p>
+                </div>
+
+                <!-- Social Media -->
+                <div>
+                    <h5 class="font-playfair text-2xl font-bold mb-4 text-orange-700">Follow Us</h5>
+                    <div class="flex flex-col items-center md:items-start space-y-3">
+                        <a href="#"
+                            class="flex items-center gap-3 hover:text-orange-300 transition duration-300 text-xl">
+                            <i class="fab fa-instagram text-2xl"></i>
+                            <span class="font-medium">Instagram</span>
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-3 hover:text-orange-300 transition duration-300 text-xl">
+                            <i class="fab fa-facebook-square text-2xl"></i>
+                            <span class="font-medium">Facebook</span>
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-3 hover:text-orange-300 transition duration-300 text-xl">
+                            <i class="fab fa-twitter text-2xl"></i>
+                            <span class="font-medium">Twitter</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hours -->
+                <div>
+                    <h5 class="font-playfair text-2xl font-bold mb-4 text-orange-700">Family Hours</h5>
+                    <p class="mb-2 text-lg">Monday - Thursday: 11am - 9pm</p>
+                    <p class="mb-2 text-lg">Friday - Saturday: 11am - 10pm</p>
+                    <p class="text-lg">Sunday: 10am - 8pm (Brunch)</p>
+                </div>
+            </div>
+
+            <div class="border-t border-orange-300 mt-8 pt-8 text-center text-lg text-orange-900">
+                <p>&copy; 2025 Flavorya. All rights reserved. Made with ❤️ for all the families.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+/*-------------  GENERAL  -------------*/
+:root {
+  --bg-family:   #fff7f1;
+  --bg-friends:  #f0fbff;
+  --bg-romantic: #fff6f9;
+
+  --c-family:   #d36c00;
+  --c-friends:  #008b8b;
+  --c-romantic: #c2185b;
+
+  --shadow: 0 6px 15px rgba(0,0,0,.08);
+  --radius: 0.75rem;
+  --transition: all .3s ease;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: var(--bg-family);
+  color: #333;
+}
+
+/*  ===== Theme tabs ===== */
+.theme-tabs {
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: .5rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.theme-tabs .tab {
+  cursor: pointer;
+  font-weight: 600;
+  padding: .4rem .9rem;
+  border-radius: var(--radius);
+  user-select: none;
+  transition: var(--transition);
+}
+
+.theme-tabs .tab:hover { background: rgba(0,0,0,.08); }
+
+/* Active tab styling */
+#family:checked   + .theme-tabs label[for="family"],
+#friends:checked  + .theme-tabs label[for="friends"],
+#romantic:checked + .theme-tabs label[for="romantic"] {
+  background: var(--c-family);
+  color: #fff;
+}
+
+/*  ===== Hero Section ===== */
+.hero {
+  height: 80vh;
+  background: url('https://picsum.photos/seed/food/1600/900') center/cover fixed;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,.6);
+}
+
+.hero .btn:hover { transform: translateY(-2px); }
+
+/* Section title */
+.section-title {
+  font-family: "Playfair Display", serif;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: currentColor;
+  display: block;
+  margin: .6rem auto 0;
+  border-radius: 2px;
+}
+
+/* ===== Food cards ===== */
+.food-card {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.food-card:hover { transform: translateY(-6px) scale(1.02); }
+
+.food-card .price {
+  font-weight: 600;
+  color: var(--c-family);
+  margin-bottom: 0;
+}
+
+/* ===== About paragraph tweaks ===== */
+.about p { margin-bottom: 1.2rem; }
+
+/* ===== Review cards ===== */
+.review-card {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.review-card:hover { transform: translateY(-4px); }
+
+.stars { color: #ffc107; }
+
+/* ===== Offer card ===== */
+.offer-wrapper {
+  background: url('https://picsum.photos/seed/rose/1600/400') center/cover fixed;
+  position: relative;
+  color: #fff;
+}
+
+.offer-card {
+  max-width: 480px;
+  background: rgba(255,255,255,.9);
+  color: #333;
+  display: none;
+}
+
+#offerToggle:checked ~ .offer-card { display: block; }
+
+/* ===== Footer ===== */
+.footer {
+  background: #222;
+  color: #eee;
+}
+
+/* --------------  THEME COLOR OVERRIDES --------------*/
+#friends:checked ~ main,
+#friends:checked ~ footer { --primary: var(--c-friends); }
+
+#friends:checked ~ body,
+#friends:checked ~ main,
+#friends:checked ~ .footer,
+#friends:checked ~ body { background: var(--bg-friends); }
+
+#friends:checked ~ main .food-card .price { color: var(--c-friends); }
+
+#romantic:checked ~ main,
+#romantic:checked ~ footer { --primary: var(--c-romantic); }
+
+#romantic:checked ~ body,
+#romantic:checked ~ main,
+#romantic:checked ~ .footer,
+#romantic:checked ~ body { background: var(--bg-romantic); }
+
+#romantic:checked ~ main .food-card .price { color: var(--c-romantic); }
+
+/* Family styling is default (already applied through root variables) */

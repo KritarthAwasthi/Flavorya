@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flavorya - Friends Hangout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Titan+One&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cinzel', serif;
+    }
+
+    .font-playfair {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-greatvibes {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    .review-text {
+      font-family: sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-blue-50">
+  <!-- Navbar -->
+  <nav class="bg-blue-300 shadow-md py-4 px-6 flex justify-between items-center sticky top-0 z-50">
+    <a href="flavorya.html" class="text-3xl font-greatvibes text-blue-900">Flavorya</a>
+    <ul class="flex space-x-6 text-lg">
+      <li><a href="#" class="hover:text-yellow-400">Home</a></li>
+      <li><a href="#menu" class="hover:text-yellow-400">Menu</a></li>
+      <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+      <li><a href="#reviews" class="hover:text-yellow-400">Reviews</a></li>
+      <li><a href="#contact" class="hover:text-yellow-400">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section
+    class="min-h-screen flex flex-col items-center justify-center px-6 py-20 bg-blue-50 text-center">
+    <h1 class="font-greatvibes text-blue-700 text-6xl md:text-7xl font-bold mb-6">Flavorya — Friend's Hangout</h1>
+    <p class="text-lg md:text-xl text-blue-900 font-light max-w-2xl mb-6 leading-relaxed whitespace-nowrap">
+        Where laughter is louder and food tastes better with friends. 🎉🍔
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center mt-4">
+      <a href="#menu"
+        class="bg-blue-500 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg shadow-md transition duration-300">Explore
+        Menu</a>
+      <a href="#reserve"
+        class="border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white font-medium py-3 px-6 rounded-lg shadow-md transition duration-300">Book
+        Table</a>
+    </div>
+    <img src="images/WhatsApp Image 2025-07-31 at 22.48.19.jpeg" alt="Friends Hanging Out"
+      class="w-full max-w-3xl mx-auto rounded-3xl shadow-lg mt-10" />
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-16 bg-gradient-to-br from-blue-50 to-yellow-50">
+    <div class="container mx-auto px-4">
+      <h2 class="font-playfair text-4xl font-bold text-center text-blue-800 mb-12">
+        Must-Have Munchies
+        <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4 rounded"></div>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/steam-momos.jpg" class="h-48 w-full object-cover" alt="Steam Momos" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Darjeeling Steam Momos</h3>
+            <p class="text-gray-600 text-sm">Delicate dumplings filled with veggies and served with fiery chutney.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/nachos.jpg" class="h-48 w-full object-cover" alt="Cheese Chilli Nachos" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Cheese Chilli Nachos</h3>
+            <p class="text-gray-600 text-sm">Crunchy nachos loaded with molten cheese, jalapeños, and chilli drizzle.
+            </p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/penne.jpg" class="h-48 w-full object-cover" alt="Penne Arabiata" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Penne Arabiata</h3>
+            <p class="text-gray-600 text-sm">Spicy tomato pasta bursting with Italian flavors and herbs.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/pizza.webp" class="h-48 w-full object-cover" alt="Pesto Paneer Pizza" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Pesto Paneer Pizza</h3>
+            <p class="text-gray-600 text-sm">Crispy base topped with pesto sauce, soft paneer and olives.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/choco-lava.jpg" class="h-48 w-full object-cover" alt="Choco Lava Cake" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Choco Lava Cake</h3>
+            <p class="text-gray-600 text-sm">Warm chocolate cake with molten center. Sweet endings guaranteed!</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center mt-6">
+        <a href="#fullmenu"
+          class="inline-block bg-blue-500 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transform hover:scale-105">
+          Explore Full Menu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-16 bg-gradient-to-br from-blue-50 to-yellow-50">
+    <div class="container mx-auto px-4">
+      <h2 class="font-playfair text-4xl font-bold text-center text-blue-800 mb-12">
+        Friends Say It Loud!
+        <div class="w-20 h-1 bg-yellow-400 mx-auto mt-4 rounded"></div>
+      </h2>
+      <div class="space-y-8">
+        <div class="flex flex-col md:flex-row justify-between bg-white p-6 rounded-xl shadow-md">
+          <p class="text-gray-700 italic text-lg font-semibold md:w-2/3">"Epic vibe! Nachos were addictive and the music
+            totally on point. We danced while munching!"</p>
+          <h4 class="font-semibold text-blue-700 md:w-1/3 text-right">— Aryan & Gang</h4>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between bg-white p-6 rounded-xl shadow-md">
+          <h4 class="font-semibold text-blue-700 md:w-1/3">— Shreya Squad</h4>
+          <p class="text-gray-700 italic text-lg font-semibold md:w-2/3 text-right">"Loved the choco lava cake and cozy
+            lighting. Insta-worthy place for sure!"</p>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between bg-white p-6 rounded-xl shadow-md">
+          <p class="text-gray-700 italic text-lg font-semibold md:w-2/3">"Momos felt like Darjeeling street-side stalls.
+            Totally nostalgic. We'll be back!"</p>
+          <h4 class="font-semibold text-blue-700 md:w-1/3 text-right">— Karan & Crew</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-blue-300 text-blue-900 py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+        <!-- Contact Info -->
+        <div>
+          <h5 class="font-playfair text-2xl font-bold mb-4">Contact Us</h5>
+          <p class="mb-2 text-lg">📞 +91 8934852273</p>
+          <p class="mb-2 text-lg">📧 friends@flavoryapalette.com</p>
+          <p class="text-lg">702 Flavorya Avenue, Mall Road, Kanpur</p>
+        </div>
+
+        <!-- Social Media -->
+        <div>
+          <h5 class="font-playfair text-2xl font-bold mb-4">Follow Us</h5>
+          <div class="flex flex-col items-center md:items-start space-y-3">
+            <a href="#" class="flex items-center gap-3 hover:text-yellow-300 transition duration-300 text-xl">
+              <i class="fab fa-instagram text-2xl"></i>
+              <span class="font-medium">Instagram</span>
+            </a>
+            <a href="#" class="flex items-center gap-3 hover:text-yellow-300 transition duration-300 text-xl">
+              <i class="fab fa-facebook-square text-2xl"></i>
+              <span class="font-medium">Facebook</span>
+            </a>
+            <a href="#" class="flex items-center gap-3 hover:text-yellow-300 transition duration-300 text-xl">
+              <i class="fab fa-twitter text-2xl"></i>
+              <span class="font-medium">Twitter</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hangout Hours -->
+        <div>
+          <h5 class="font-playfair text-2xl font-bold mb-4">Hangout Hours</h5>
+          <p class="mb-2 text-lg">Mon - Thu: 12pm - 10pm</p>
+          <p class="mb-2 text-lg">Fri - Sat: 12pm - 12am</p>
+          <p class="text-lg">Sunday: 11am - 9pm</p>
+        </div>
+      </div>
+
+      <div class="border-t border-yellow-300 mt-8 pt-8 text-center text-lg text-blue-900">
+        <p>&copy; 2025 Flavorya Palette. All rights reserved. Designed for epic friendships 🥳</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

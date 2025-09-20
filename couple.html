@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flavorya - Romantic Date Night</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Titan+One&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cinzel', serif;
+    }
+
+    .font-playfair {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-greatvibes {
+      font-family: 'Great Vibes', cursive;
+    }
+  </style>
+</head>
+
+<body class="bg-pink-50">
+  <!-- Navbar -->
+  <nav class="bg-pink-300 shadow-md py-4 px-6 flex justify-between items-center sticky top-0 z-50">
+    <a href="flavorya.html" class="text-3xl font-greatvibes text-purple-900">Flavorya</a>
+    <ul class="flex space-x-6 text-lg">
+      <li><a href="#" class="hover:text-purple-700">Home</a></li>
+      <li><a href="#menu" class="hover:text-purple-700">Menu</a></li>
+      <li><a href="#about" class="hover:text-purple-700">About</a></li>
+      <li><a href="#reviews" class="hover:text-purple-700">Reviews</a></li>
+      <li><a href="#contact" class="hover:text-purple-700">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col items-center justify-center px-6 py-20 bg-pink-50 text-center">
+    <h1 class="font-greatvibes text-purple-800 text-6xl md:text-7xl font-bold mb-6">Flavorya — Couple's Date
+      Night</h1>
+    <p class="text-lg md:text-xl text-purple-900 font-light max-w-2xl mb-6 leading-relaxed">
+      A romantic escape where candlelight meets comfort food ❤️
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center mt-4">
+      <a href="#menu"
+        class="bg-purple-500 hover:bg-purple-700 text-white font-medium py-3 px-6 rounded-lg shadow-md transition duration-300">Explore
+        Menu</a>
+      <a href="#reserve"
+        class="border-2 border-purple-500 text-purple-500 hover:bg-purple-500 hover:text-white font-medium py-3 px-6 rounded-lg shadow-md transition duration-300">Reserve
+        Table</a>
+    </div>
+    <img src="images/couple.jpeg" alt="Romantic Couple Dining"
+      class="w-full max-w-3xl mx-auto rounded-3xl shadow-lg mt-10" />
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-16 bg-gradient-to-br from-pink-100 to-purple-100">
+    <div class="container mx-auto px-4">
+      <h2 class="font-playfair text-4xl font-bold text-center text-purple-800 mb-12">
+        Romantic Bites for Two
+        <div class="w-20 h-1 bg-pink-400 mx-auto mt-4 rounded"></div>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/noodles.webp" class="h-48 w-full object-cover" alt="Schezwan Noodles" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Paneer Schezwan Noodles</h3>
+            <p class="text-gray-600 text-sm">Spicy, saucy, stir-fried with love and tossed with soft paneer chunks.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/garlic-bread.jpg" class="h-48 w-full object-cover" alt="Cheese Garlic Bread" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Cheese Garlic Bread</h3>
+            <p class="text-gray-600 text-sm">Warm, cheesy delight with a crispy golden crust and garlic infusion.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/chilli-paneer.jpg" class="h-48 w-full object-cover" alt="Crispy Chilli Paneer" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Crispy Chilli Paneer</h3>
+            <p class="text-gray-600 text-sm">Romantically spicy! Perfectly crisp cubes tossed in sweet & spicy glaze.
+            </p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/roll.webp" class="h-48 w-full object-cover" alt="Grilled Veggie Sandwich" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Spring Roll</h3>
+            <p class="text-gray-600 text-sm">Crispy golden rolls packed with seasoned veggies and served with sweet
+              chili sauce.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <img src="images/shake.jpg" class="h-48 w-full object-cover" alt="Kit Kat Shake" />
+          <div class="p-6">
+            <h3 class="font-semibold text-xl text-gray-800 mb-2">Kit Kat Shake</h3>
+            <p class="text-gray-600 text-sm">Rich, chocolaty shake topped with Kit Kat chunks and whipped cream.</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center mt-6">
+        <a href="#fullmenu"
+          class="inline-block bg-purple-500 hover:bg-purple-700 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transform hover:scale-105">
+          Explore Full Menu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-16 bg-gradient-to-br from-pink-100 to-purple-100">
+    <div class="container mx-auto px-4">
+      <h2 class="font-playfair text-4xl font-bold text-center text-purple-800 mb-12">
+        Love Notes from Couples
+        <div class="w-20 h-1 bg-pink-400 mx-auto mt-4 rounded"></div>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <p class="text-gray-700 italic text-lg mb-4">“The soft lighting and noodles made our anniversary dinner
+            magical. Thank you, Flavorya!”</p>
+          <h4 class="font-semibold text-purple-700 text-right">— Aanya & Kunal</h4>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <p class="text-gray-700 italic text-lg mb-4">“That Kit Kat Shake was the real dessert of the evening – second
+            only to her smile.”</p>
+          <h4 class="font-semibold text-purple-700 text-right">— Rohit & Meher</h4>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <p class="text-gray-700 italic text-lg mb-4">“Peaceful, beautiful, and cozy. The garlic bread melted in our
+            mouths like poetry.”</p>
+          <h4 class="font-semibold text-purple-700 text-right">— Rhea & Adit</h4>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <p class="text-gray-700 italic text-lg mb-4">“We found our new Friday date spot! The vibe is elegant and food
+            just feels made with love.”</p>
+          <h4 class="font-semibold text-purple-700 text-right">— Ishita & Dhruv</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-purple-300 text-purple-900 py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+        <div>
+          <h5 class="font-playfair text-2xl font-bold mb-4">Reach Us</h5>
+          <p class="mb-2 text-lg">📞 +91 8934852273</p>
+          <p class="mb-2 text-lg">📧 romance@flavoryapalette.com</p>
+          <p class="text-lg">702 Flavorya Avenue, Mall Road, Kanpur</p>
+        </div>
+        <div>
+          <h5 class="font-playfair text-2xl font-bold mb-4">Stay Connected</h5>
+          <div class="flex flex-col items-center md:items-start space-y-3">
+            <a href="#" class="flex items-center gap-3 hover:text-pink-300 transition duration-300 text-xl">
+              <i class="fab fa-instagram text-2xl"></i>
+              <span class="font-medium">Instagram</span>
+            </a>
+            <a href="#" class="flex items-center gap-3 hover:text-pink-300 transition duration-300 text-xl">
+              <i class="fab fa-facebook-square text-2xl"></i>
+              <span class="font-medium">Facebook</span>
+            </a>
+            <a href="#" class="flex items-center gap-3 hover:text-pink-300 transition duration-300 text-xl">
+              <i class="fab fa-twitter text-2xl"></i>
+              <span class="font-medium">Twitter</span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h5 class="font-playfair text-2xl font-bold mb-4">Date Hours</h5>
+          <p class="mb-2 text-lg">Mon - Thu: 1pm - 10pm</p>
+          <p class="mb-2 text-lg">Fri - Sat: 2pm - 12am</p>
+          <p class="text-lg">Sunday: 12pm - 9pm</p>
+        </div>
+      </div>
+      <div class="border-t border-pink-300 mt-8 pt-8 text-center text-lg text-purple-900">
+        <p>&copy; 2025 Flavorya. Crafted with love for your special moments 💖</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
